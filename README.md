@@ -8,7 +8,7 @@
 
 ## 📌 What This Is
 
-SliceMatic is a digital ordering system for a single-outlet pizza delivery brand in New Ashok Nagar, Delhi. This Stage 2 submission is the **Gradio MVP** — a working web application that replaces the outlet's phone-based order-taking with a structured, validated, data-logging ordering flow.
+SliceMatic is a digital ordering system for a single-outlet pizza delivery brand in New Ashok Nagar, Delhi. This is the **Gradio MVP** — a working web application that replaces the outlet's phone-based order-taking with a structured, validated, data-logging ordering flow.
 
 The system handles:
 - Customer intake (name + phone validation)
@@ -221,15 +221,8 @@ The loader handles malformed lines defensively — a single bad line is skipped 
 
 ## 👩‍💻 Author
 
-**Shamika** · Decision Science Manager · FDE Academy Programme Batch 2487  
+**Shamika** · Decision Science Manager ·  
 GitHub: [shamikadumbre10-lab](https://github.com/shamikadumbre10-lab)
 
 ---
 
-## 🔜 Stage 3 (Coming Next)
-
-Stage 3 will rebuild this as a full-stack production application:
-- **Frontend:** Next.js deployed on Vercel
-- **Backend + Database:** Supabase (PostgreSQL)
-- **AI Feature:** OpenRouter-powered recommendation engine
-- **Admin Dashboard:** Order history, revenue summary, CSV export
