@@ -1,5 +1,5 @@
 # 🍕 SliceMatic — PizzaFlow Ordering System
-### FDE Academy Programme · Batch 2487 · Stage 2 Submission
+
 
 > A fully functional, cart-based pizza ordering system built as a Gradio MVP.  
 > From customer intake to itemised GST bill — with validation, discounts, and order logging.
